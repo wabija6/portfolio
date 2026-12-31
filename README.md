@@ -1,50 +1,87 @@
-# Wabi Jabesa — Personal Portfolio
+<div align="center">
 
-Personal portfolio website for **Wabi Jabesa**, an Information Systems student and aspiring full-stack developer. It presents professional background, selected projects, and ways to get in touch.
+# Wabi Jabesa
+### Personal Portfolio
 
-## Live website
+A clean, multi-page portfolio showcasing my background, selected work, and ways to connect.
 
-**[Visit the portfolio](https://wabija6.github.io/portfolio/)**
+[![View live portfolio](https://img.shields.io/badge/Explore-Portfolio-0A66C2?style=for-the-badge&logo=githubpages&logoColor=white)](https://wabija6.github.io/portfolio/)
+[![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-## Website sections
+</div>
 
-- **Home** — introduction and portfolio overview
-- **About** — background and skills
-- **Projects** — selected work
-- **Contact** — contact information and form
-- **Certificate** — downloadable certificate PDF
+---
+
+## About
+
+Hi, I'm **Wabi Jabesa**, an Information Systems student and aspiring full-stack developer. This site is my home on the web: a place to share what I do, the projects I'm building, and how to reach me.
+
+## Explore the site
+
+| Section | What you'll find |
+| --- | --- |
+| [Home](https://wabija6.github.io/portfolio/) | Introduction and portfolio overview |
+| [About](https://wabija6.github.io/portfolio/about.html) | Background, interests, and skills |
+| [Projects](https://wabija6.github.io/portfolio/projects.html) | Selected projects and work |
+| [Contact](https://wabija6.github.io/portfolio/contact.html) | Contact details and form |
+
+## Highlights
+
+- Dedicated pages for an easy-to-follow portfolio experience
+- Project and background details in one place
+- Contact page for getting in touch
+- Search-engine essentials, including a sitemap and `robots.txt`
+- Certificate document available in the site's `pdf/` directory
 
 ## Technology
 
-- HTML, CSS, and JavaScript for the website
-- Node.js and Express for the API
-- MySQL for backend data
+**Website:** HTML, CSS, and JavaScript  
+**Backend API:** Node.js, Express, and MySQL
 
-The repository also contains backend routes for blog, contact, newsletter, and project data. The backend requires its own server and database configuration; the GitHub Pages site serves the static portfolio frontend.
+The API code is included in this repository, but GitHub Pages only hosts the static website. The API needs a separately configured Node.js server and database to run.
 
-## Repository structure
+## Run locally
+
+To preview the website, open `index.html` in a browser or serve the repository with a local static-file server.
+
+To run the backend, use Node.js and npm, install the dependencies, configure the required environment and database settings, then start the server:
+
+```bash
+npm install
+npm start
+```
+
+Keep database credentials and other secrets out of source control.
+
+## Project layout
 
 ```text
 .
-├── index.html          # Home page
+├── index.html          # Portfolio home page
 ├── about.html          # About page
 ├── projects.html       # Projects page
 ├── contact.html        # Contact page
 ├── css/                # Stylesheets
-├── js/                 # Browser-side JavaScript
-├── images/             # Site images
+├── js/                 # Browser-side scripts
+├── images/             # Images and visual assets
 ├── pdf/                # Downloadable documents
-├── server.js           # Express API entry point
-├── routes/             # API routes
-└── package.json        # Backend dependencies and scripts
+├── routes/             # Express API routes
+├── controllers/        # API request handlers
+├── config/             # Backend configuration
+├── server.js           # API entry point
+└── package.json        # Backend scripts and dependencies
 ```
-
-## Local development
-
-Open `index.html` in a browser or use a local static-file server to preview the frontend. The backend is a separate Node.js application; from the repository root, install its dependencies with `npm install` and run `npm start` after configuring the required database and environment settings.
-
-Do not commit database credentials or other secrets to the repository.
 
 ## Deployment
 
-The frontend is published with GitHub Pages from this repository. Updates pushed to the configured publishing branch are reflected on the live site after GitHub Pages finishes deploying.
+The static portfolio is published with GitHub Pages from the `main` branch. Visit **[wabija6.github.io/portfolio](https://wabija6.github.io/portfolio/)** to see the site.
+
+---
+
+<div align="center">
+
+Built by **Wabi Jabesa** · [GitHub profile](https://github.com/wabija6)
+
+</div>
