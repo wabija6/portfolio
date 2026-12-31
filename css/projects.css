@@ -352,6 +352,51 @@ body {
     transition: transform 0.6s ease;
 }
 
+.project-cover {
+    height: 220px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: #fff;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.project-cover span {
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    line-height: 1.08;
+}
+
+.project-cover small {
+    margin-top: 0.8rem;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.project-cover-travel {
+    background: linear-gradient(135deg, #173b3b, #276c68 55%, #c98b4b);
+}
+
+.project-cover-portfolio {
+    background: linear-gradient(135deg, #17223b, #334e72 55%, #8395b2);
+}
+
+.project-cover-discover {
+    background: linear-gradient(135deg, #27324a, #526d7d 55%, #bd8f57);
+}
+
+.project-cover-tasks {
+    background: linear-gradient(135deg, #202b45, #435e87 55%, #91b1c2);
+}
+
+.project-cover-exams {
+    background: linear-gradient(135deg, #292448, #58457c 55%, #b47d8b);
+}
+
 .project-card:hover .project-image img {
     transform: scale(1.1);
 }
@@ -457,6 +502,7 @@ body {
 
 .project-links {
     display: flex;
+    flex-wrap: wrap;
     gap: 1.5rem;
     border-top: 1px solid var(--border-color);
     padding-top: 1rem;

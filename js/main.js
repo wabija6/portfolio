@@ -83,94 +83,6 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         });
     });
-    
-    
- const typedWords = ['Developer', 'Problem Solver', 'Student', 'Creative Thinker'];
-let wordIndex = 0;
-let charIndex = 0;
-let isDeleting = false;
-const typedTextElement = document.querySelector('.typed-text');
-
-function typeEffect() {
-    if (!typedTextElement) return;
-    
-    const currentWord = typedWords[wordIndex];
-    
-    if (isDeleting) {
-        typedTextElement.textContent = currentWord.substring(0, charIndex - 1);
-        charIndex--;
-    } else {
-        typedTextElement.textContent = currentWord.substring(0, charIndex + 1);
-        charIndex++;
-    }
-    
-    if (!isDeleting && charIndex === currentWord.length) {
-        isDeleting = true;
-        setTimeout(typeEffect, 3000);  // Pause 3 seconds before deleting
-        return;
-    }
-    
-    if (isDeleting && charIndex === 0) {
-        isDeleting = false;
-        wordIndex = (wordIndex + 1) % typedWords.length;
-        setTimeout(typeEffect, 1000);  // Pause 1 second before next word
-        return;
-    }
-    
-    const speed = isDeleting ? 100 : 150;  // Slower typing
-    setTimeout(typeEffect, speed);
-}
-
-if (typedTextElement) {
-    setTimeout(typeEffect, 1000);
-}
-    
-    
-    const counters = document.querySelectorAll('.counter-number, .stat-number, .exp-number');
-    
-    const counterObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const counter = entry.target;
-                const target = parseInt(counter.getAttribute('data-target') || counter.innerText);
-                let current = 0;
-                const increment = target / 50;
-                
-                const timer = setInterval(() => {
-                    current += increment;
-                    if (current >= target) {
-                        counter.innerText = target;
-                        clearInterval(timer);
-                    } else {
-                        counter.innerText = Math.floor(current);
-                    }
-                }, 30);
-                
-                counterObserver.unobserve(counter);
-            }
-        });
-    }, { threshold: 0.5 });
-    
-    counters.forEach(counter => {
-        counterObserver.observe(counter);
-    });
-    
-    
-    const revealElements = document.querySelectorAll('.reveal-left, .reveal-right, .reveal-up, .reveal-scale, .stagger-container');
-    
-    const revealObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('active');
-            }
-        });
-    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
-    
-    revealElements.forEach(el => {
-        revealObserver.observe(el);
-    });
-    
-    
     const navbar = document.querySelector('.navbar');
     
     window.addEventListener('scroll', function() {
@@ -195,35 +107,11 @@ if (typedTextElement) {
     });
 
     
-    const yearElement = document.querySelector('.footer-bottom-content p, .footer-content p, footer p');
+    const yearElement = document.querySelector('.footer-bottom-content p');
     if (yearElement) {
         const currentYear = new Date().getFullYear();
         yearElement.innerHTML = yearElement.innerHTML.replace('2026', currentYear);
     }
-    
-    // ============================================
-    // PROGRESS BAR ANIMATION (for about page)
-    // ============================================
-    
-    const progressBars = document.querySelectorAll('.progress');
-    
-    const progressObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const bar = entry.target;
-                const width = bar.style.width;
-                bar.style.width = '0';
-                setTimeout(() => {
-                    bar.style.width = width;
-                }, 100);
-                progressObserver.unobserve(bar);
-            }
-        });
-    }, { threshold: 0.5 });
-    
-    progressBars.forEach(bar => {
-        progressObserver.observe(bar);
-    });
     
     // ============================================
     // CLOSE MOBILE MENU ON WINDOW RESIZE
