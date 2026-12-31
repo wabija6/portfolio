@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Wabi Jabesa — Personal Portfolio</title>
+  <desc id="desc">A modern navy and violet banner for Wabi Jabesa's portfolio.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10172a"/>
+      <stop offset="0.55" stop-color="#182747"/>
+      <stop offset="1" stop-color="#30215c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#83d8ff"/>
+      <stop offset="1" stop-color="#b9a2ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+  <circle cx="1030" cy="60" r="190" fill="#8d73ff" opacity=".1"/>
+  <circle cx="1050" cy="185" r="115" fill="none" stroke="url(#accent)" stroke-opacity=".38" stroke-width="1.5"/>
+  <circle cx="1050" cy="185" r="82" fill="none" stroke="#fff" stroke-opacity=".17" stroke-width="1"/>
+  <circle cx="1050" cy="185" r="48" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".22"/>
+  <path d="M1016 185h68M1050 151v68" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  <rect x="72" y="66" width="118" height="30" rx="15" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".15"/>
+  <text x="131" y="86" text-anchor="middle" fill="#c9d6f2" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">PORTFOLIO</text>
+  <text x="72" y="174" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5">Wabi Jabesa</text>
+  <text x="74" y="218" fill="#cbd7ee" font-family="Arial, Helvetica, sans-serif" font-size="20">Information Systems student · Aspiring full-stack developer</text>
+  <rect x="74" y="258" width="44" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="74" y="292" fill="#aebcda" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="1">SELECTED WORK  /  BACKGROUND  /  CONTACT</text>
+</svg>
